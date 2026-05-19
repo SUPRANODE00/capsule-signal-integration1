@@ -1,0 +1,8 @@
+{
+  "signal_id": "SIG-NEURO-042",
+  "channel": "neuro",
+  "frequency_hz": 250.0,
+  "amplitude": 5.3,
+  "snr_db": 12.0,
+  "metadata": {"origin": "dark_EP"}
+}
